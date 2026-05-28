@@ -21,6 +21,7 @@
         "zoomHotkeysEnabled": false
       }
     ],
+    "macOSPrivateApi": true,
     "security": {
       "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: http://asset.localhost data: blob: file:; media-src 'self' asset: http://asset.localhost data: blob: file:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost http://localhost:* ws://localhost:* https:; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'"
     }
@@ -39,9 +40,7 @@
     "macOS": {
       "signingIdentity": "Developer ID Application",
       "entitlements": "./Entitlements.mac.plist",
-      "files": {
-        "Info.plist": "./Info.plist"
-      }
+      "infoPlist": "./Info.plist"
     },
     "icon": [
       "icons/icon.png",
